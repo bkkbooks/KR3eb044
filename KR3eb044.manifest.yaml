@@ -1,0 +1,24 @@
+canonical_identifier: bkk:krp/KR3eb044/v1
+canonical_location: https://kanripo.org/bkk/KR3eb044/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 醫學真經察脈總括
+  identifiers:
+    krp: KR3eb044
+  tags:
+    kr-categories: KR3eb
+    tls-dates: dat04360
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eb044.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - seq: 1
+    filename: KR3eb044_001.yaml
+    hash: sha256:f4be9ae6b1af86eb8889ae08cdb740847e7852a32f03c739dbdc203641f7f8f9
+table_of_contents: []
+hash: sha256:184ed053c7d68e093cd35c19e7204ee49e662dace693607811e2acdad6e9956c

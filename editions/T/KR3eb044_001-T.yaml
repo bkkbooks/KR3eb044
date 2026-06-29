@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3eb044/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 醫學真經察脈總括
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eb044.xml
+hash: sha256:f4be9ae6b1af86eb8889ae08cdb740847e7852a32f03c739dbdc203641f7f8f9
